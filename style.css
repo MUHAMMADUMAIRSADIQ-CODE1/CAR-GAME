@@ -1,0 +1,59 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  background-image: url("https://static.vecteezy.com/system/resources/previews/008/888/451/original/horizontal-view-of-asphalt-road-with-bike-lense-background-of-trees-and-green-grass-with-puddle-and-mountain-under-the-blue-sky-vector.jpg");
+  background-repeat: repeat-x;
+  background-size: cover;
+  position: relative;
+  background-position-x: 0px;
+  overflow: hidden;
+  transition: background-image 0.1s;
+}
+
+#first-img {
+  width: 400px;
+  background-color: transparent;
+  position: absolute;
+  top: 350px;
+  left: 200px;
+}
+
+#second-img {
+  width: 200px;
+  cursor: pointer;
+}
+
+#third-img {
+  width: 200px;
+  cursor: pointer;
+  position: relative;
+  left: 800px;
+  top: 5px;
+}
+
+#fourth-img {
+  width: 150px;
+  cursor: pointer;
+  position: relative;
+  left: 400px;
+  top: 0px;
+  transform: rotate(180deg);
+}
+
+#fifth-img {
+  width: 75px;
+  position: absolute;
+  bottom: -295px;
+   
+}
+.front-wheel{
+  left: 476px;
+}
+.back-wheel{
+left: 245px;
+}
